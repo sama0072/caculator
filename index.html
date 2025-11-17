@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+    <script src="script.js"></script> 
+</head>
+<body onload="updateDisplay()">
+    <p class="top" id="top"></p>
+    <table>
+        <tr>
+            <td><button id="button7">7</button></td>
+            <td><button id="button8">8</button></td>
+            <td><button id="button9">9</button></td>
+            <td><button id="button/" onclick="doCalc()">/</button></td>
+        </tr>
+        <tr>
+            <td><button id="button4">4</button></td>
+            <td><button id="button5">5</button></td>
+            <td><button id="button6">6</button></td>
+            <td><button id="button*" onclick="doCalc()">*</button></td>
+        </tr>
+        <tr>
+            <td><button id="button1">1</button></td>
+            <td><button id="button2">2</button></td>
+            <td><button id="button3">3</button></td>
+            <td><button id="button-" onclick="doCalc()">-</button></td>
+        </tr>
+        <tr>
+            <td><button id="button.">.</button></td>
+            <td><button id="button0">0</button></td>
+            <td><button id="button=">=</button></td>
+            <td><button id="button+" onclick="doCalc()">+</button></td>
+        </tr>
+    </table>
+</body>
